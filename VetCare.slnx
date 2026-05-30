@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VetCare.API/VetCare.API.csproj" />
+    <Project Path="src/VetCare.Application/VetCare.Application.csproj" />
+    <Project Path="src/VetCare.Domain/VetCare.Domain.csproj" />
+    <Project Path="src/VetCare.Infrastructure/VetCare.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VetCare.Domain.Tests/VetCare.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
