@@ -1,7 +1,5 @@
 ﻿# VetCare - Mapeamento da Entrega
 
-Este documento aponta onde esta cada parte solicitada no trabalho.
-
 ## Parte 1 - Modelar aplicacoes com Domain-Driven Design
 
 ### Evidencias observadas (Ubiquitous Language, Entities, Value Objects, Repositories, Aggregate, Bounded Contexts, Domain Services, Factories, ACL)
